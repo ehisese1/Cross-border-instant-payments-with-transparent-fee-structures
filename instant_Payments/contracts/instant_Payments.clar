@@ -277,7 +277,6 @@
     (ok true)
   )
 )
-
 ;; Update fee structure
 (define-public (update-fee-structure (currency (string-ascii 3)) (base-fee uint) (percentage-fee uint) (min-fee uint) (max-fee uint))
   (begin
