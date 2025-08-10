@@ -86,7 +86,6 @@
     next-timestamp
   )
 )
-
 ;; Check if currency is supported
 (define-read-only (is-currency-supported (currency (string-ascii 3)))
   (is-some (index-of (var-get supported-currencies) currency))
