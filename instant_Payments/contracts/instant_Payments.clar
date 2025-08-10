@@ -129,7 +129,6 @@
 (define-read-only (get-balance (user principal) (currency (string-ascii 3)))
   (default-to u0 (get balance (map-get? user-balances { user: user, currency: currency })))
 )
-
 ;; Get payment details
 (define-read-only (get-payment (payment-id uint))
   (map-get? payments { payment-id: payment-id })
