@@ -304,7 +304,6 @@
     (ok true)
   )
 )
-
 ;; Get contract statistics
 (define-read-only (get-contract-stats)
   {
