@@ -183,7 +183,6 @@
     )
   )
 )
-
 ;; Create instant cross-border payment
 (define-public (create-payment (recipient principal) (amount uint) (from-currency (string-ascii 3)) (to-currency (string-ascii 3)))
   (let 
