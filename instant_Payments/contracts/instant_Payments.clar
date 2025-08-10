@@ -101,7 +101,6 @@
     )
   )
 )
-
 ;; Calculate transaction fee
 (define-read-only (calculate-fee (amount uint) (currency (string-ascii 3)))
   (match (map-get? fee-structures { currency: currency })
