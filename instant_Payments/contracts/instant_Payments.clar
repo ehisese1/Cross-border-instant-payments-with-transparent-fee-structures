@@ -242,7 +242,6 @@
     (ok payment-id)
   )
 )
-
 ;; Withdraw funds from user balance
 (define-public (withdraw (amount uint) (currency (string-ascii 3)))
   (let 
