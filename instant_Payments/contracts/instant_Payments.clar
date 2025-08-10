@@ -164,7 +164,6 @@
 )
 
 ;; Public functions
-
 ;; Deposit funds to user balance
 (define-public (deposit (amount uint) (currency (string-ascii 3)))
   (begin
